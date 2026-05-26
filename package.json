@@ -1,0 +1,24 @@
+{
+  "name": "@agiprolabs/scrubbing",
+  "version": "1.0.0",
+  "description": "High-performance video-to-sequence chroma-key extraction & scroll/mouse-scrubbing engine for web applications.",
+  "main": "ScrubbingDeck.jsx",
+  "scripts": {
+    "convert": "python3 converter.py"
+  },
+  "keywords": [
+    "react",
+    "video-scrubbing",
+    "chroma-key",
+    "scroll-animation",
+    "mouse-scrubbing",
+    "webp",
+    "ffmpeg"
+  ],
+  "author": "agiprolabs",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+    "prop-types": "^15.0.0"
+  }
+}
